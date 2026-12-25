@@ -428,13 +428,13 @@
   hyphens: none;
 }
 
-/* 允许 code 标签在手机端自动换行，避免撑破页面 */
+
 .page__content code {
   white-space: normal;
   word-break: break-word;
 }
 
-/* 2. Education & Work Experiences 表格：保留原本自然左对齐，只做清爽美化 */
+
 .page__content table {
   width: 100%;
   table-layout: auto;
@@ -443,7 +443,7 @@
   margin-bottom: 1.5em;
 }
 
-/* 隐藏 Markdown 产生的多余空白表头行 */
+
 .page__content table thead {
   display: none;
 }
@@ -460,7 +460,7 @@
   border-bottom: none;
 }
 
-/* 左侧 Logo 列：兼容方形与长条形 Logo，视觉比例更协调 */
+
 .page__content table td:first-child {
   width: 135px;
   text-align: center;
@@ -478,13 +478,13 @@
   margin: 0 auto;
 }
 
-/* 右侧文字列：自然左对齐，不强行拉散 */
+
 .page__content table td:last-child {
   text-align: left;
   padding-right: 4px;
 }
 
-/* 手机端适当缩小 Logo 列，给文字留足空间 */
+
 @media (max-width: 600px) {
   .page__content table td:first-child {
     width: 86px;
