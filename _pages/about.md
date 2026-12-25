@@ -7,7 +7,7 @@ redirect_from:
 - /about.html
 ---
 
-<div lang="en" style="font-family: 'Times New Roman', Times, serif; line-height: 1.65; text-align: justify; text-justify: inter-ideograph; -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word;" markdown="1">
+<div class="justified-block" lang="en" markdown="1">
 
 Welcome to my homepage. I am currently an MPhil student at the Hong Kong University of Science and Technology (HKUST), supervised by <a href="https://scholar.google.com/citations?user=NUV28h8AAAAJ&hl=en"><code>Associate Prof. Dasa Gu</code></a> and co-supervised by <a href="https://scholar.google.com/citations?user=sB519ukAAAAJ&hl=en"><code>Chair Prof. Alexis Kai Hon Lau</code></a> (Head of ENVR, HKUST).  
 
@@ -38,7 +38,7 @@ My research interests focus on AI for Environment, Remote Sensing, Computer Visi
 | <img src="{{ '/images/CAS.png' | absolute_url }}" alt="AIR, Chinese Academy of Sciences" width="120"> | **Research Assistant — AIR, Chinese Academy of Sciences**<br>*May 2023 – Jul. 2023*<br>Advised by <a href="https://people.ucas.ac.cn/~shenzhanfeng"><code>Prof. Zhanfeng Shen</code></a> |
 | <img src="{{ '/images/PKU.png' | absolute_url }}" alt="Peking University" width="120"> | **Research Intern — Peking University**<br>*Jul. 2022 – Aug. 2022*<br>Advised by <a href="https://irsgis.pku.edu.cn/ls/dh1111/cxw/index.htm"><code>Prof. Xiuwan Chen</code></a> |
 
-<div lang="en" style="font-family: 'Times New Roman', Times, serif; line-height: 1.65; text-align: justify; text-justify: inter-ideograph; -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word;" markdown="1">
+<div class="justified-block" lang="en" markdown="1">
 
 Awards & Prizes
 ======
