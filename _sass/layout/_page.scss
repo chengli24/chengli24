@@ -404,8 +404,10 @@
 
 
 
-.page__content p,
-.page__content li {
+/* 1. 仅对顶部简介和底部 Awards/Services 开启左右两端对齐 */
+.justified-block {
+  font-family: 'Times New Roman', Times, serif;
+  line-height: 1.65;
   text-align: justify;
   text-justify: inter-ideograph;
   -webkit-hyphens: auto;
@@ -413,58 +415,87 @@
   overflow-wrap: break-word;
 }
 
+.justified-block p,
+.justified-block li {
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+.justified-block h1,
+.justified-block h2,
+.justified-block h3 {
+  text-align: left;
+  hyphens: none;
+}
+
+/* 允许 code 标签在手机端自动换行，避免撑破页面 */
 .page__content code {
   white-space: normal;
   word-break: break-word;
 }
 
-
+/* 2. Education & Work Experiences 表格：保留原本自然左对齐，只做清爽美化 */
 .page__content table {
-  display: table !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  table-layout: fixed !important;
+  width: 100%;
+  table-layout: auto;
   border-collapse: collapse;
+  border: none;
+  margin-bottom: 1.5em;
 }
 
-
+/* 隐藏 Markdown 产生的多余空白表头行 */
 .page__content table thead {
-  display: none !important;
+  display: none;
 }
 
+.page__content table td {
+  border: none;
+  border-bottom: 1px solid #eaecef;
+  vertical-align: middle;
+  padding: 12px 10px;
+  line-height: 1.6;
+}
 
-.page__content table th:first-child,
+.page__content table tr:last-child td {
+  border-bottom: none;
+}
+
+/* 左侧 Logo 列：兼容方形与长条形 Logo，视觉比例更协调 */
 .page__content table td:first-child {
-  width: 135px !important;
-  vertical-align: middle;
+  width: 135px;
   text-align: center;
-  padding: 10px 14px 10px 0 !important;
-}
-
-.page__content table th:last-child,
-.page__content table td:last-child {
-  width: auto !important;
-  vertical-align: middle;
-  text-align: justify;
-  padding: 10px 0 !important;
+  padding-left: 4px;
+  padding-right: 16px;
 }
 
 .page__content table td:first-child img {
-  width: 115px;
-  max-width: 100%;
+  max-width: 110px;
+  max-height: 68px;
+  width: auto;
   height: auto;
+  object-fit: contain;
   display: block;
   margin: 0 auto;
 }
 
+/* 右侧文字列：自然左对齐，不强行拉散 */
+.page__content table td:last-child {
+  text-align: left;
+  padding-right: 4px;
+}
 
+/* 手机端适当缩小 Logo 列，给文字留足空间 */
 @media (max-width: 600px) {
-  .page__content table th:first-child,
   .page__content table td:first-child {
-    width: 76px !important;
-    padding: 8px 10px 8px 0 !important;
+    width: 86px;
+    padding-left: 0;
+    padding-right: 10px;
   }
   .page__content table td:first-child img {
-    width: 64px;
+    max-width: 74px;
+    max-height: 52px;
+  }
+  .page__content table td {
+    padding: 10px 4px;
   }
 }
