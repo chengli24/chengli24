@@ -403,6 +403,7 @@
 
 
 
+
 .page__content p,
 .page__content li {
   text-align: justify;
@@ -419,34 +420,51 @@
 
 
 .page__content table {
-  display: table;
-  width: 100%;
-  table-layout: fixed;
+  display: table !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  table-layout: fixed !important;
+  border-collapse: collapse;
 }
 
+
+.page__content table thead {
+  display: none !important;
+}
+
+
+.page__content table th:first-child,
 .page__content table td:first-child {
-  width: 140px;
+  width: 135px !important;
   vertical-align: middle;
   text-align: center;
-  padding-left: 0;
+  padding: 10px 14px 10px 0 !important;
 }
 
+.page__content table th:last-child,
 .page__content table td:last-child {
-  width: auto;
+  width: auto !important;
   vertical-align: middle;
   text-align: justify;
-  padding-right: 0;
+  padding: 10px 0 !important;
+}
+
+.page__content table td:first-child img {
+  width: 115px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 
 @media (max-width: 600px) {
+  .page__content table th:first-child,
   .page__content table td:first-child {
-    width: 80px;
-    padding-left: 0;
-    padding-right: 10px;
+    width: 76px !important;
+    padding: 8px 10px 8px 0 !important;
   }
   .page__content table td:first-child img {
-    width: 70px;
-    height: auto;
+    width: 64px;
   }
 }
